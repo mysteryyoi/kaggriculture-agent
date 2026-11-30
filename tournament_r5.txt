@@ -1,0 +1,443 @@
+﻿.\.venv\Scripts\python.exe : OpenSpiel exception: Unknown game 'universal_poker'. Available games are:
+At line:1 char:351
++ ... FFERED="1"; .\.venv\Scripts\python.exe tools\tournament.py --games 6  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (OpenSpiel excep...able games are::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2048
+add_noise
+amazons
+amazons_proxy
+ant_foraging_arena
+antichess
+backgammon
+backgammon_proxy
+banqi
+bargaining
+bargaining_proxy
+battleship
+blackjack
+blotto
+breakthrough
+breakthrough_proxy
+bridge
+bridge_arena
+bridge_uncontested_bidding
+cached_tree
+capture_the_flag
+capture_the_flag_proxy
+catch
+chat_game
+checkers
+checkers_proxy
+chess
+chinese_checkers
+cliff_walking
+clobber
+clobber_proxy
+coin_game
+coin_game_arena
+coin_game_proxy
+colored_trails
+connect_four
+connect_four_proxy
+coop_box_pushing
+coop_to_1p
+coordinated_mp
+crazy_eights
+crazyhouse
+cribbage
+crossword
+cursor_go
+dark_chess
+dark_hex
+dark_hex_ir
+dark_hex_proxy
+deep_sea
+dots_and_boxes
+dots_and_boxes_proxy
+dou_dizhu
+efg_game
+einstein_wurfelt_nicht
+euchre
+first_sealed_auction
+gin_rummy
+gin_rummy_proxy
+go
+go_fish
+go_proxy
+gomoku
+goofspiel
+havannah
+havannah_proxy
+hearts
+hex
+hive
+hive_proxy
+kriegspiel
+kuhn_poker
+laser_tag
+latent_ttt
+leduc_poker
+lewis_signaling
+liars_dice
+liars_dice_ir
+lines_of_action
+lines_of_action_proxy
+maedn
+mancala
+mancala_proxy
+markov_soccer
+markov_soccer_proxy
+matching_pennies_3p
+matrix_bos
+matrix_brps
+matrix_cd
+matrix_coordination
+matrix_mp
+matrix_pd
+matrix_rps
+matrix_rpsw
+matrix_sh
+matrix_shapleys_game
+mfg_crowd_modelling
+mfg_crowd_modelling_2d
+mfg_dynamic_routing
+mfg_garnet
+misere
+mnk
+morpion_solitaire
+negotiation
+negotiation_proxy
+nfg_game
+nim
+nine_mens_morris
+nine_mens_morris_proxy
+normal_form_extensive_game
+oh_hell
+oshi_zumo
+oshi_zumo_proxy
+othello
+othello_proxy
+oware
+pathfinding
+pentago
+phantom_go
+phantom_ttt
+phantom_ttt_ir
+pig
+python_ant_foraging
+python_ant_foraging_proxy
+python_block_dominoes
+python_dynamic_routing
+python_hangman
+python_iterated_prisoners_dilemma
+python_kuhn_poker
+python_liars_poker
+python_pokerkit_wrapper
+python_pokerkit_wrapper_acpc_style
+python_repeated_pokerkit
+python_team_dominoes
+python_tic_tac_toe
+quoridor
+rbc
+repeated_game
+repeated_leduc_poker
+restricted_nash_response
+sheriff
+shogi
+shogi_proxy
+skat
+snake
+snake_proxy
+social_deduction
+solitaire
+spades
+start_at
+stones_and_gems
+tarok
+tic_tac_toe
+tiny_bridge_2p
+tiny_bridge_4p
+tiny_hanabi
+trade_comm
+turn_based_simultaneous_game
+twixt
+ultimate_tic_tac_toe
+ultimate_tic_tac_toe_proxy
+xiangqi
+y
+y_proxy
+yacht
+zerosum
+OpenSpiel exception: Unknown game 'repeated_poker'. Available games are:
+2048
+add_noise
+amazons
+amazons_proxy
+ant_foraging_arena
+antichess
+backgammon
+backgammon_proxy
+banqi
+bargaining
+bargaining_proxy
+battleship
+blackjack
+blotto
+breakthrough
+breakthrough_proxy
+bridge
+bridge_arena
+bridge_uncontested_bidding
+cached_tree
+capture_the_flag
+capture_the_flag_proxy
+catch
+chat_game
+checkers
+checkers_proxy
+chess
+chinese_checkers
+cliff_walking
+clobber
+clobber_proxy
+coin_game
+coin_game_arena
+coin_game_proxy
+colored_trails
+connect_four
+connect_four_proxy
+coop_box_pushing
+coop_to_1p
+coordinated_mp
+crazy_eights
+crazyhouse
+cribbage
+crossword
+cursor_go
+dark_chess
+dark_hex
+dark_hex_ir
+dark_hex_proxy
+deep_sea
+dots_and_boxes
+dots_and_boxes_proxy
+dou_dizhu
+efg_game
+einstein_wurfelt_nicht
+euchre
+first_sealed_auction
+gin_rummy
+gin_rummy_proxy
+go
+go_fish
+go_proxy
+gomoku
+goofspiel
+havannah
+havannah_proxy
+hearts
+hex
+hive
+hive_proxy
+kriegspiel
+kuhn_poker
+laser_tag
+latent_ttt
+leduc_poker
+lewis_signaling
+liars_dice
+liars_dice_ir
+lines_of_action
+lines_of_action_proxy
+maedn
+mancala
+mancala_proxy
+markov_soccer
+markov_soccer_proxy
+matching_pennies_3p
+matrix_bos
+matrix_brps
+matrix_cd
+matrix_coordination
+matrix_mp
+matrix_pd
+matrix_rps
+matrix_rpsw
+matrix_sh
+matrix_shapleys_game
+mfg_crowd_modelling
+mfg_crowd_modelling_2d
+mfg_dynamic_routing
+mfg_garnet
+misere
+mnk
+morpion_solitaire
+negotiation
+negotiation_proxy
+nfg_game
+nim
+nine_mens_morris
+nine_mens_morris_proxy
+normal_form_extensive_game
+oh_hell
+oshi_zumo
+oshi_zumo_proxy
+othello
+othello_proxy
+oware
+pathfinding
+pentago
+phantom_go
+phantom_ttt
+phantom_ttt_ir
+pig
+python_ant_foraging
+python_ant_foraging_proxy
+python_block_dominoes
+python_dynamic_routing
+python_hangman
+python_iterated_prisoners_dilemma
+python_kuhn_poker
+python_liars_poker
+python_pokerkit_wrapper
+python_pokerkit_wrapper_acpc_style
+python_repeated_pokerkit
+python_team_dominoes
+python_tic_tac_toe
+quoridor
+rbc
+repeated_game
+repeated_leduc_poker
+restricted_nash_response
+sheriff
+shogi
+shogi_proxy
+skat
+snake
+snake_proxy
+social_deduction
+solitaire
+spades
+start_at
+stones_and_gems
+tarok
+tic_tac_toe
+tiny_bridge_2p
+tiny_bridge_4p
+tiny_hanabi
+trade_comm
+turn_based_simultaneous_game
+twixt
+ultimate_tic_tac_toe
+ultimate_tic_tac_toe_proxy
+xiangqi
+y
+y_proxy
+yacht
+zerosum
+round-robin: 14 candidates, 91 pairings x 6 games = 546 games
+
+  [  6/546] default vs no-animals: 6-0
+  [ 12/546] default vs dumper: 1-5
+  [ 18/546] default vs melon-max: 6-0
+  [ 24/546] default vs labor-max: 6-0
+  [ 30/546] default vs sheep-cow-mix: 6-0
+  [ 36/546] default vs herd-ramp-q3: 2-4
+  [ 42/546] default vs mm-30: 2-4
+  [ 48/546] default vs mm-60: 2-4
+  [ 54/546] default vs mm-90: 2-4
+  [ 60/546] default vs melon-mix: 2-4
+  [ 66/546] default vs mm60-melon: 2-4
+  [ 72/546] default vs herd-ramp-hedge: 2-4
+  [ 78/546] default vs herd-rush-mm: 5-1
+  [ 84/546] no-animals vs dumper: 0-6
+  [ 90/546] no-animals vs melon-max: 0-6
+  [ 96/546] no-animals vs labor-max: 0-6
+  [102/546] no-animals vs sheep-cow-mix: 0-6
+  [108/546] no-animals vs herd-ramp-q3: 0-6
+  [114/546] no-animals vs mm-30: 0-6
+  [120/546] no-animals vs mm-60: 0-6
+  [126/546] no-animals vs mm-90: 0-6
+  [132/546] no-animals vs melon-mix: 0-6
+  [138/546] no-animals vs mm60-melon: 0-6
+  [144/546] no-animals vs herd-ramp-hedge: 0-6
+  [150/546] no-animals vs herd-rush-mm: 0-6
+  [156/546] dumper vs melon-max: 6-0
+  [162/546] dumper vs labor-max: 6-0
+  [168/546] dumper vs sheep-cow-mix: 6-0
+  [174/546] dumper vs herd-ramp-q3: 6-0
+  [180/546] dumper vs mm-30: 6-0
+  [186/546] dumper vs mm-60: 6-0
+  [192/546] dumper vs mm-90: 6-0
+  [198/546] dumper vs melon-mix: 5-1
+  [204/546] dumper vs mm60-melon: 6-0
+  [210/546] dumper vs herd-ramp-hedge: 5-1
+  [216/546] dumper vs herd-rush-mm: 6-0
+  [222/546] melon-max vs labor-max: 2-4
+  [228/546] melon-max vs sheep-cow-mix: 4-2
+  [234/546] melon-max vs herd-ramp-q3: 1-5
+  [240/546] melon-max vs mm-30: 0-6
+  [246/546] melon-max vs mm-60: 0-6
+  [252/546] melon-max vs mm-90: 1-5
+  [258/546] melon-max vs melon-mix: 0-6
+  [264/546] melon-max vs mm60-melon: 1-5
+  [270/546] melon-max vs herd-ramp-hedge: 3-3
+  [276/546] melon-max vs herd-rush-mm: 0-6
+  [282/546] labor-max vs sheep-cow-mix: 5-1
+  [288/546] labor-max vs herd-ramp-q3: 3-3
+  [294/546] labor-max vs mm-30: 2-4
+  [300/546] labor-max vs mm-60: 2-4
+  [306/546] labor-max vs mm-90: 2-4
+  [312/546] labor-max vs melon-mix: 2-4
+  [318/546] labor-max vs mm60-melon: 3-3
+  [324/546] labor-max vs herd-ramp-hedge: 3-3
+  [330/546] labor-max vs herd-rush-mm: 4-2
+  [336/546] sheep-cow-mix vs herd-ramp-q3: 1-5
+  [342/546] sheep-cow-mix vs mm-30: 1-5
+  [348/546] sheep-cow-mix vs mm-60: 1-5
+  [354/546] sheep-cow-mix vs mm-90: 1-5
+  [360/546] sheep-cow-mix vs melon-mix: 0-6
+  [366/546] sheep-cow-mix vs mm60-melon: 0-6
+  [372/546] sheep-cow-mix vs herd-ramp-hedge: 1-5
+  [378/546] sheep-cow-mix vs herd-rush-mm: 1-5
+  [384/546] herd-ramp-q3 vs mm-30: 2-4
+  [390/546] herd-ramp-q3 vs mm-60: 2-4
+  [396/546] herd-ramp-q3 vs mm-90: 2-4
+  [402/546] herd-ramp-q3 vs melon-mix: 2-4
+  [408/546] herd-ramp-q3 vs mm60-melon: 2-4
+  [414/546] herd-ramp-q3 vs herd-ramp-hedge: 2-4
+  [420/546] herd-ramp-q3 vs herd-rush-mm: 5-1
+  [426/546] mm-30 vs mm-60: 4-2
+  [432/546] mm-30 vs mm-90: 2-4
+  [438/546] mm-30 vs melon-mix: 1-5
+  [444/546] mm-30 vs mm60-melon: 4-2
+  [450/546] mm-30 vs herd-ramp-hedge: 3-3
+  [456/546] mm-30 vs herd-rush-mm: 4-2
+  [462/546] mm-60 vs mm-90: 1-5
+  [468/546] mm-60 vs melon-mix: 2-4
+  [474/546] mm-60 vs mm60-melon: 2-4
+  [480/546] mm-60 vs herd-ramp-hedge: 3-3
+  [486/546] mm-60 vs herd-rush-mm: 5-1
+  [492/546] mm-90 vs melon-mix: 1-5
+  [498/546] mm-90 vs mm60-melon: 3-3
+  [504/546] mm-90 vs herd-ramp-hedge: 3-3
+  [510/546] mm-90 vs herd-rush-mm: 6-0
+  [516/546] melon-mix vs mm60-melon: 3-3
+  [522/546] melon-mix vs herd-ramp-hedge: 2-4
+  [528/546] melon-mix vs herd-rush-mm: 3-3
+  [534/546] mm60-melon vs herd-ramp-hedge: 2-4
+  [540/546] mm60-melon vs herd-rush-mm: 5-1
+  [546/546] herd-ramp-hedge vs herd-rush-mm: 0-6
+Traceback (most recent call last):
+  File "E:\kraggleculture\tools\tournament.py", line 265, in <module>
+    main()
+    ~~~~^^
+  File "E:\kraggleculture\tools\tournament.py", line 241, in main
+    strength = bradley_terry(names, wins, args.games)
+  File "E:\kraggleculture\tools\tournament.py", line 186, in bradley_terry
+    p = {n: v / norm for n, v in new.items()}
+            ~~^~~~~~
+ZeroDivisionError: float division by zero

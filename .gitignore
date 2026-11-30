@@ -1,0 +1,41 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Build output
+submission.tar.gz
+
+# Episode artifacts
+out/
+replays/
+logs/
+*.replay.json
+
+# Never commit Kaggle credentials
+kaggle.json
+access_token
+.kaggle/
+.pytest_tmp/
+
+# Ladder scrape artifacts (replays are ~25 MB each)
+ladder/
+loss/
+episode-*-replay.json
+*.log
+
+# Rival agent workspace (not ours to publish)
+gpt/
+
+# Large scraped competition artifacts
+89231643.json
+*publicleaderboard*.csv
+leaderboard.csv
+*publicleaderboard*.zip
+
+# Verbatim copy of the competition page (Kaggle's text, not ours to publish);
+# docs/RULES.md is our own cited reference instead.
+readme/
+
+# Harness for the rival agent in gpt/, which is excluded above
+tools/duel_gpt.py

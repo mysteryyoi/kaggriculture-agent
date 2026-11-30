@@ -1,0 +1,393 @@
+﻿.\.venv\Scripts\python.exe : OpenSpiel exception: Unknown game 'universal_poker'. Available games are:
+At line:1 char:351
++ ... FFERED="1"; .\.venv\Scripts\python.exe tools\tournament.py --roster r ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (OpenSpiel excep...able games are::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2048
+add_noise
+amazons
+amazons_proxy
+ant_foraging_arena
+antichess
+backgammon
+backgammon_proxy
+banqi
+bargaining
+bargaining_proxy
+battleship
+blackjack
+blotto
+breakthrough
+breakthrough_proxy
+bridge
+bridge_arena
+bridge_uncontested_bidding
+cached_tree
+capture_the_flag
+capture_the_flag_proxy
+catch
+chat_game
+checkers
+checkers_proxy
+chess
+chinese_checkers
+cliff_walking
+clobber
+clobber_proxy
+coin_game
+coin_game_arena
+coin_game_proxy
+colored_trails
+connect_four
+connect_four_proxy
+coop_box_pushing
+coop_to_1p
+coordinated_mp
+crazy_eights
+crazyhouse
+cribbage
+crossword
+cursor_go
+dark_chess
+dark_hex
+dark_hex_ir
+dark_hex_proxy
+deep_sea
+dots_and_boxes
+dots_and_boxes_proxy
+dou_dizhu
+efg_game
+einstein_wurfelt_nicht
+euchre
+first_sealed_auction
+gin_rummy
+gin_rummy_proxy
+go
+go_fish
+go_proxy
+gomoku
+goofspiel
+havannah
+havannah_proxy
+hearts
+hex
+hive
+hive_proxy
+kriegspiel
+kuhn_poker
+laser_tag
+latent_ttt
+leduc_poker
+lewis_signaling
+liars_dice
+liars_dice_ir
+lines_of_action
+lines_of_action_proxy
+maedn
+mancala
+mancala_proxy
+markov_soccer
+markov_soccer_proxy
+matching_pennies_3p
+matrix_bos
+matrix_brps
+matrix_cd
+matrix_coordination
+matrix_mp
+matrix_pd
+matrix_rps
+matrix_rpsw
+matrix_sh
+matrix_shapleys_game
+mfg_crowd_modelling
+mfg_crowd_modelling_2d
+mfg_dynamic_routing
+mfg_garnet
+misere
+mnk
+morpion_solitaire
+negotiation
+negotiation_proxy
+nfg_game
+nim
+nine_mens_morris
+nine_mens_morris_proxy
+normal_form_extensive_game
+oh_hell
+oshi_zumo
+oshi_zumo_proxy
+othello
+othello_proxy
+oware
+pathfinding
+pentago
+phantom_go
+phantom_ttt
+phantom_ttt_ir
+pig
+python_ant_foraging
+python_ant_foraging_proxy
+python_block_dominoes
+python_dynamic_routing
+python_hangman
+python_iterated_prisoners_dilemma
+python_kuhn_poker
+round-robin: 8 candidates, 28 pairings x 4 games = 112 games
+
+python_liars_poker
+python_pokerkit_wrapper
+python_pokerkit_wrapper_acpc_style
+python_repeated_pokerkit
+python_team_dominoes
+python_tic_tac_toe
+quoridor
+rbc
+repeated_game
+repeated_leduc_poker
+restricted_nash_response
+sheriff
+shogi
+shogi_proxy
+skat
+snake
+snake_proxy
+social_deduction
+solitaire
+spades
+start_at
+stones_and_gems
+tarok
+tic_tac_toe
+tiny_bridge_2p
+tiny_bridge_4p
+tiny_hanabi
+trade_comm
+turn_based_simultaneous_game
+twixt
+ultimate_tic_tac_toe
+ultimate_tic_tac_toe_proxy
+xiangqi
+y
+y_proxy
+yacht
+zerosum
+OpenSpiel exception: Unknown game 'repeated_poker'. Available games are:
+2048
+add_noise
+amazons
+amazons_proxy
+ant_foraging_arena
+antichess
+backgammon
+backgammon_proxy
+banqi
+bargaining
+bargaining_proxy
+battleship
+blackjack
+blotto
+breakthrough
+breakthrough_proxy
+bridge
+bridge_arena
+bridge_uncontested_bidding
+cached_tree
+capture_the_flag
+capture_the_flag_proxy
+catch
+chat_game
+checkers
+checkers_proxy
+chess
+chinese_checkers
+cliff_walking
+clobber
+clobber_proxy
+coin_game
+coin_game_arena
+coin_game_proxy
+colored_trails
+connect_four
+connect_four_proxy
+coop_box_pushing
+coop_to_1p
+coordinated_mp
+crazy_eights
+crazyhouse
+cribbage
+crossword
+cursor_go
+dark_chess
+dark_hex
+dark_hex_ir
+dark_hex_proxy
+deep_sea
+dots_and_boxes
+dots_and_boxes_proxy
+dou_dizhu
+efg_game
+einstein_wurfelt_nicht
+euchre
+first_sealed_auction
+gin_rummy
+gin_rummy_proxy
+go
+go_fish
+go_proxy
+gomoku
+goofspiel
+havannah
+havannah_proxy
+hearts
+hex
+hive
+hive_proxy
+kriegspiel
+kuhn_poker
+laser_tag
+latent_ttt
+leduc_poker
+lewis_signaling
+liars_dice
+liars_dice_ir
+lines_of_action
+lines_of_action_proxy
+maedn
+mancala
+mancala_proxy
+markov_soccer
+markov_soccer_proxy
+matching_pennies_3p
+matrix_bos
+matrix_brps
+matrix_cd
+matrix_coordination
+matrix_mp
+matrix_pd
+matrix_rps
+matrix_rpsw
+matrix_sh
+matrix_shapleys_game
+mfg_crowd_modelling
+mfg_crowd_modelling_2d
+mfg_dynamic_routing
+mfg_garnet
+misere
+mnk
+morpion_solitaire
+negotiation
+negotiation_proxy
+nfg_game
+nim
+nine_mens_morris
+nine_mens_morris_proxy
+normal_form_extensive_game
+oh_hell
+oshi_zumo
+oshi_zumo_proxy
+othello
+othello_proxy
+oware
+pathfinding
+pentago
+phantom_go
+phantom_ttt
+phantom_ttt_ir
+pig
+python_ant_foraging
+python_ant_foraging_proxy
+python_block_dominoes
+python_dynamic_routing
+python_hangman
+python_iterated_prisoners_dilemma
+python_kuhn_poker
+python_liars_poker
+python_pokerkit_wrapper
+python_pokerkit_wrapper_acpc_style
+python_repeated_pokerkit
+python_team_dominoes
+python_tic_tac_toe
+quoridor
+rbc
+repeated_game
+repeated_leduc_poker
+restricted_nash_response
+sheriff
+shogi
+shogi_proxy
+skat
+snake
+snake_proxy
+social_deduction
+solitaire
+spades
+start_at
+stones_and_gems
+tarok
+tic_tac_toe
+tiny_bridge_2p
+tiny_bridge_4p
+tiny_hanabi
+trade_comm
+turn_based_simultaneous_game
+twixt
+ultimate_tic_tac_toe
+ultimate_tic_tac_toe_proxy
+xiangqi
+y
+y_proxy
+yacht
+zerosum
+  [  4/112] champ vs champ-rx06: 3-1
+  [  8/112] champ vs champ-dump: 3-1
+  [ 12/112] champ vs champ-cow10: 4-0
+  [ 16/112] champ vs champ-cow6: 3-1
+  [ 20/112] champ vs champ-straw22: 3-1
+  [ 24/112] champ vs champ-sheep: 4-0
+  [ 28/112] champ vs champ-nogoose: 1-3
+  [ 32/112] champ-rx06 vs champ-dump: 2-2
+  [ 36/112] champ-rx06 vs champ-cow10: 4-0
+  [ 40/112] champ-rx06 vs champ-cow6: 2-2
+  [ 44/112] champ-rx06 vs champ-straw22: 3-1
+  [ 48/112] champ-rx06 vs champ-sheep: 4-0
+  [ 52/112] champ-rx06 vs champ-nogoose: 2-2
+  [ 56/112] champ-dump vs champ-cow10: 4-0
+  [ 60/112] champ-dump vs champ-cow6: 2-2
+  [ 64/112] champ-dump vs champ-straw22: 3-1
+  [ 68/112] champ-dump vs champ-sheep: 4-0
+  [ 72/112] champ-dump vs champ-nogoose: 2-2
+  [ 76/112] champ-cow10 vs champ-cow6: 3-1
+  [ 80/112] champ-cow10 vs champ-straw22: 3-1
+  [ 84/112] champ-cow10 vs champ-sheep: 3-1
+  [ 88/112] champ-cow10 vs champ-nogoose: 1-3
+  [ 92/112] champ-cow6 vs champ-straw22: 4-0
+  [ 96/112] champ-cow6 vs champ-sheep: 2-2
+  [100/112] champ-cow6 vs champ-nogoose: 1-3
+  [104/112] champ-straw22 vs champ-sheep: 2-2
+  [108/112] champ-straw22 vs champ-nogoose: 1-3
+  [112/112] champ-sheep vs champ-nogoose: 0-4
+
+======================================================================
+rank        candidate      BT    W    L  mean margin
+----------------------------------------------------------------------
+   1            champ    3.09   21    7       +3,951
+   2    champ-nogoose    2.60   20    8       +6,154
+   3       champ-rx06    1.88   18   10       +4,566
+   4       champ-dump    1.88   18   10       +2,850
+   5       champ-cow6    0.88   13   15       -1,977
+   6      champ-cow10    0.55   10   18       -2,266
+   7    champ-straw22    0.33    7   21       -4,777
+   8      champ-sheep    0.22    5   23       -8,500
+
+pair grid (row wins vs column):
+          champ champ-n champ-r champ-d champ-c champ-c champ-s champ-s
+  champ       -       1       3       3       3       4       3       4
+champ-n       3       -       2       2       3       3       3       4
+champ-r       1       2       -       2       2       4       3       4
+champ-d       1       2       2       -       2       4       3       4
+champ-c       1       1       2       2       -       1       4       2
+champ-c       0       1       0       0       3       -       3       3
+champ-s       1       1       1       1       0       1       -       2
+champ-s       0       0       0       0       2       1       2       -

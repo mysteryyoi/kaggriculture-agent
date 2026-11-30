@@ -1,0 +1,501 @@
+﻿.\.venv\Scripts\python.exe : OpenSpiel exception: Unknown game 'universal_poker'. Available games are:
+At line:1 char:412
++ ... FFERED="1"; .\.venv\Scripts\python.exe tools\tournament.py --games 4  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (OpenSpiel excep...able games are::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2048
+add_noise
+amazons
+amazons_proxy
+ant_foraging_arena
+antichess
+backgammon
+backgammon_proxy
+banqi
+bargaining
+bargaining_proxy
+battleship
+blackjack
+blotto
+breakthrough
+breakthrough_proxy
+bridge
+bridge_arena
+bridge_uncontested_bidding
+cached_tree
+capture_the_flag
+capture_the_flag_proxy
+catch
+chat_game
+checkers
+checkers_proxy
+chess
+chinese_checkers
+cliff_walking
+clobber
+clobber_proxy
+coin_game
+coin_game_arena
+coin_game_proxy
+colored_trails
+connect_four
+connect_four_proxy
+coop_box_pushing
+coop_to_1p
+coordinated_mp
+crazy_eights
+crazyhouse
+cribbage
+crossword
+cursor_go
+dark_chess
+dark_hex
+dark_hex_ir
+dark_hex_proxy
+deep_sea
+dots_and_boxes
+dots_and_boxes_proxy
+dou_dizhu
+efg_game
+einstein_wurfelt_nicht
+euchre
+first_sealed_auction
+gin_rummy
+gin_rummy_proxy
+go
+go_fish
+go_proxy
+gomoku
+goofspiel
+havannah
+havannah_proxy
+hearts
+hex
+hive
+hive_proxy
+kriegspiel
+kuhn_poker
+laser_tag
+latent_ttt
+leduc_poker
+lewis_signaling
+liars_dice
+liars_dice_ir
+lines_of_action
+lines_of_action_proxy
+maedn
+mancala
+mancala_proxy
+markov_soccer
+markov_soccer_proxy
+matching_pennies_3p
+matrix_bos
+matrix_brps
+matrix_cd
+matrix_coordination
+matrix_mp
+matrix_pd
+matrix_rps
+matrix_rpsw
+matrix_sh
+matrix_shapleys_game
+mfg_crowd_modelling
+mfg_crowd_modelling_2d
+mfg_dynamic_routing
+mfg_garnet
+misere
+mnk
+morpion_solitaire
+negotiation
+negotiation_proxy
+nfg_game
+nim
+nine_mens_morris
+nine_mens_morris_proxy
+normal_form_extensive_game
+oh_hell
+oshi_zumo
+oshi_zumo_proxy
+othello
+othello_proxy
+oware
+pathfinding
+pentago
+phantom_go
+phantom_ttt
+phantom_ttt_ir
+pig
+python_ant_foraging
+python_ant_foraging_proxy
+python_block_dominoes
+python_dynamic_routing
+python_hangman
+python_iterated_prisoners_dilemma
+python_kuhn_poker
+round-robin: 16 candidates, 120 pairings x 4 games = 480 games
+
+python_liars_poker
+python_pokerkit_wrapper
+python_pokerkit_wrapper_acpc_style
+python_repeated_pokerkit
+python_team_dominoes
+python_tic_tac_toe
+quoridor
+rbc
+repeated_game
+repeated_leduc_poker
+restricted_nash_response
+sheriff
+shogi
+shogi_proxy
+skat
+snake
+snake_proxy
+social_deduction
+solitaire
+spades
+start_at
+stones_and_gems
+tarok
+tic_tac_toe
+tiny_bridge_2p
+tiny_bridge_4p
+tiny_hanabi
+trade_comm
+turn_based_simultaneous_game
+twixt
+ultimate_tic_tac_toe
+ultimate_tic_tac_toe_proxy
+xiangqi
+y
+y_proxy
+yacht
+zerosum
+OpenSpiel exception: Unknown game 'repeated_poker'. Available games are:
+2048
+add_noise
+amazons
+amazons_proxy
+ant_foraging_arena
+antichess
+backgammon
+backgammon_proxy
+banqi
+bargaining
+bargaining_proxy
+battleship
+blackjack
+blotto
+breakthrough
+breakthrough_proxy
+bridge
+bridge_arena
+bridge_uncontested_bidding
+cached_tree
+capture_the_flag
+capture_the_flag_proxy
+catch
+chat_game
+checkers
+checkers_proxy
+chess
+chinese_checkers
+cliff_walking
+clobber
+clobber_proxy
+coin_game
+coin_game_arena
+coin_game_proxy
+colored_trails
+connect_four
+connect_four_proxy
+coop_box_pushing
+coop_to_1p
+coordinated_mp
+crazy_eights
+crazyhouse
+cribbage
+crossword
+cursor_go
+dark_chess
+dark_hex
+dark_hex_ir
+dark_hex_proxy
+deep_sea
+dots_and_boxes
+dots_and_boxes_proxy
+dou_dizhu
+efg_game
+einstein_wurfelt_nicht
+euchre
+first_sealed_auction
+gin_rummy
+gin_rummy_proxy
+go
+go_fish
+go_proxy
+gomoku
+goofspiel
+havannah
+havannah_proxy
+hearts
+hex
+hive
+hive_proxy
+kriegspiel
+kuhn_poker
+laser_tag
+latent_ttt
+leduc_poker
+lewis_signaling
+liars_dice
+liars_dice_ir
+lines_of_action
+lines_of_action_proxy
+maedn
+mancala
+mancala_proxy
+markov_soccer
+markov_soccer_proxy
+matching_pennies_3p
+matrix_bos
+matrix_brps
+matrix_cd
+matrix_coordination
+matrix_mp
+matrix_pd
+matrix_rps
+matrix_rpsw
+matrix_sh
+matrix_shapleys_game
+mfg_crowd_modelling
+mfg_crowd_modelling_2d
+mfg_dynamic_routing
+mfg_garnet
+misere
+mnk
+morpion_solitaire
+negotiation
+negotiation_proxy
+nfg_game
+nim
+nine_mens_morris
+nine_mens_morris_proxy
+normal_form_extensive_game
+oh_hell
+oshi_zumo
+oshi_zumo_proxy
+othello
+othello_proxy
+oware
+pathfinding
+pentago
+phantom_go
+phantom_ttt
+phantom_ttt_ir
+pig
+python_ant_foraging
+python_ant_foraging_proxy
+python_block_dominoes
+python_dynamic_routing
+python_hangman
+python_iterated_prisoners_dilemma
+python_kuhn_poker
+python_liars_poker
+python_pokerkit_wrapper
+python_pokerkit_wrapper_acpc_style
+python_repeated_pokerkit
+python_team_dominoes
+python_tic_tac_toe
+quoridor
+rbc
+repeated_game
+repeated_leduc_poker
+restricted_nash_response
+sheriff
+shogi
+shogi_proxy
+skat
+snake
+snake_proxy
+social_deduction
+solitaire
+spades
+start_at
+stones_and_gems
+tarok
+tic_tac_toe
+tiny_bridge_2p
+tiny_bridge_4p
+tiny_hanabi
+trade_comm
+turn_based_simultaneous_game
+twixt
+ultimate_tic_tac_toe
+ultimate_tic_tac_toe_proxy
+xiangqi
+y
+y_proxy
+yacht
+zerosum
+  [  4/480] default vs reactive-06: 0-4
+  [  8/480] default vs reactive-12: 0-4
+  [ 12/480] default vs goose-lite: 4-0
+  [ 16/480] default vs cows-late: 2-2
+  [ 20/480] default vs no-animals: 3-1
+  [ 24/480] default vs hoarder: 4-0
+  [ 28/480] default vs dumper: 0-4
+  [ 32/480] default vs melon-max: 1-3
+  [ 36/480] default vs staples: 3-1
+  [ 40/480] default vs labor-max: 2-2
+  [ 44/480] default vs rx-goose-lite: 3-1
+  [ 48/480] default vs cow-herd: 1-3
+  [ 52/480] default vs cow-strawberry: 0-4
+  [ 56/480] default vs sheep-cow-mix: 2-2
+  [ 60/480] default vs rx-cow-herd: 0-4
+  [ 64/480] reactive-06 vs reactive-12: 0-4
+  [ 68/480] reactive-06 vs goose-lite: 3-1
+  [ 72/480] reactive-06 vs cows-late: 3-1
+  [ 76/480] reactive-06 vs no-animals: 4-0
+  [ 80/480] reactive-06 vs hoarder: 4-0
+  [ 84/480] reactive-06 vs dumper: 0-4
+  [ 88/480] reactive-06 vs melon-max: 2-2
+  [ 92/480] reactive-06 vs staples: 3-1
+  [ 96/480] reactive-06 vs labor-max: 2-2
+  [100/480] reactive-06 vs rx-goose-lite: 3-1
+  [104/480] reactive-06 vs cow-herd: 1-3
+  [108/480] reactive-06 vs cow-strawberry: 0-4
+  [112/480] reactive-06 vs sheep-cow-mix: 1-3
+  [116/480] reactive-06 vs rx-cow-herd: 0-4
+  [120/480] reactive-12 vs goose-lite: 3-1
+  [124/480] reactive-12 vs cows-late: 3-1
+  [128/480] reactive-12 vs no-animals: 3-1
+  [132/480] reactive-12 vs hoarder: 4-0
+  [136/480] reactive-12 vs dumper: 0-4
+  [140/480] reactive-12 vs melon-max: 2-2
+  [144/480] reactive-12 vs staples: 3-1
+  [148/480] reactive-12 vs labor-max: 2-2
+  [152/480] reactive-12 vs rx-goose-lite: 3-1
+  [156/480] reactive-12 vs cow-herd: 1-3
+  [160/480] reactive-12 vs cow-strawberry: 0-4
+  [164/480] reactive-12 vs sheep-cow-mix: 1-3
+  [168/480] reactive-12 vs rx-cow-herd: 0-4
+  [172/480] goose-lite vs cows-late: 2-2
+  [176/480] goose-lite vs no-animals: 1-3
+  [180/480] goose-lite vs hoarder: 2-2
+  [184/480] goose-lite vs dumper: 1-3
+  [188/480] goose-lite vs melon-max: 4-0
+  [192/480] goose-lite vs staples: 4-0
+  [196/480] goose-lite vs labor-max: 2-2
+  [200/480] goose-lite vs rx-goose-lite: 2-2
+  [204/480] goose-lite vs cow-herd: 1-3
+  [208/480] goose-lite vs cow-strawberry: 2-2
+  [212/480] goose-lite vs sheep-cow-mix: 1-3
+  [216/480] goose-lite vs rx-cow-herd: 1-3
+  [220/480] cows-late vs no-animals: 0-4
+  [224/480] cows-late vs hoarder: 2-2
+  [228/480] cows-late vs dumper: 1-3
+  [232/480] cows-late vs melon-max: 1-3
+  [236/480] cows-late vs staples: 4-0
+  [240/480] cows-late vs labor-max: 1-3
+  [244/480] cows-late vs rx-goose-lite: 2-2
+  [248/480] cows-late vs cow-herd: 0-4
+  [252/480] cows-late vs cow-strawberry: 0-4
+  [256/480] cows-late vs sheep-cow-mix: 1-3
+  [260/480] cows-late vs rx-cow-herd: 0-4
+  [264/480] no-animals vs hoarder: 1-3
+  [268/480] no-animals vs dumper: 0-4
+  [272/480] no-animals vs melon-max: 1-3
+  [276/480] no-animals vs staples: 4-0
+  [280/480] no-animals vs labor-max: 3-1
+  [284/480] no-animals vs rx-goose-lite: 2-2
+  [288/480] no-animals vs cow-herd: 3-1
+  [292/480] no-animals vs cow-strawberry: 0-4
+  [296/480] no-animals vs sheep-cow-mix: 1-3
+  [300/480] no-animals vs rx-cow-herd: 3-1
+  [304/480] hoarder vs dumper: 0-4
+  [308/480] hoarder vs melon-max: 0-4
+  [312/480] hoarder vs staples: 2-2
+  [316/480] hoarder vs labor-max: 2-2
+  [320/480] hoarder vs rx-goose-lite: 2-2
+  [324/480] hoarder vs cow-herd: 0-4
+  [328/480] hoarder vs cow-strawberry: 0-4
+  [332/480] hoarder vs sheep-cow-mix: 1-3
+  [336/480] hoarder vs rx-cow-herd: 0-4
+  [340/480] dumper vs melon-max: 2-2
+  [344/480] dumper vs staples: 3-1
+  [348/480] dumper vs labor-max: 2-2
+  [352/480] dumper vs rx-goose-lite: 3-1
+  [356/480] dumper vs cow-herd: 1-3
+  [360/480] dumper vs cow-strawberry: 0-4
+  [364/480] dumper vs sheep-cow-mix: 1-3
+  [368/480] dumper vs rx-cow-herd: 0-4
+  [372/480] melon-max vs staples: 4-0
+  [376/480] melon-max vs labor-max: 1-3
+  [380/480] melon-max vs rx-goose-lite: 3-1
+  [384/480] melon-max vs cow-herd: 2-2
+  [388/480] melon-max vs cow-strawberry: 0-4
+  [392/480] melon-max vs sheep-cow-mix: 1-3
+  [396/480] melon-max vs rx-cow-herd: 0-4
+  [400/480] staples vs labor-max: 2-2
+  [404/480] staples vs rx-goose-lite: 2-2
+  [408/480] staples vs cow-herd: 1-3
+  [412/480] staples vs cow-strawberry: 0-4
+  [416/480] staples vs sheep-cow-mix: 0-4
+  [420/480] staples vs rx-cow-herd: 1-3
+  [424/480] labor-max vs rx-goose-lite: 1-3
+  [428/480] labor-max vs cow-herd: 1-3
+  [432/480] labor-max vs cow-strawberry: 0-4
+  [436/480] labor-max vs sheep-cow-mix: 2-2
+  [440/480] labor-max vs rx-cow-herd: 1-3
+  [444/480] rx-goose-lite vs cow-herd: 2-2
+  [448/480] rx-goose-lite vs cow-strawberry: 2-2
+  [452/480] rx-goose-lite vs sheep-cow-mix: 1-3
+  [456/480] rx-goose-lite vs rx-cow-herd: 0-4
+  [460/480] cow-herd vs cow-strawberry: 2-2
+  [464/480] cow-herd vs sheep-cow-mix: 3-1
+  [468/480] cow-herd vs rx-cow-herd: 2-2
+  [472/480] cow-strawberry vs sheep-cow-mix: 4-0
+  [476/480] cow-strawberry vs rx-cow-herd: 4-0
+  [480/480] sheep-cow-mix vs rx-cow-herd: 0-4
+
+======================================================================
+rank        candidate      BT    W    L  mean margin
+----------------------------------------------------------------------
+   1   cow-strawberry    9.70   54    6      +14,168
+   2      rx-cow-herd    4.41   48   12       +9,145
+   3         cow-herd    2.27   41   19       +5,780
+   4           dumper    1.77   38   22       +1,789
+   5    sheep-cow-mix    1.52   36   24       +1,693
+   6      reactive-12    1.21   33   27       +1,094
+   7      reactive-06    0.97   30   30         +539
+   8        melon-max    0.97   30   30         -513
+   9       no-animals    0.78   27   33       -3,071
+  10        labor-max    0.72   26   34         -897
+  11          default    0.67   25   35       -1,737
+  12       goose-lite    0.67   25   35       -2,984
+  13    rx-goose-lite    0.57   23   37       -1,308
+  14        cows-late    0.39   18   42       -4,137
+  15          hoarder    0.27   14   46       -6,935
+  16          staples    0.22   12   48      -12,626
+
+pair grid (row wins vs column):
+        cow-str rx-cow- cow-her  dumper sheep-c reactiv reactiv melon-m no-anim labor-m default goose-l rx-goos cows-la hoarder staples
+cow-str       -       4       2       4       4       4       4       4       4       4       4       2       2       4       4       4
+rx-cow-       0       -       2       4       4       4       4       4       1       3       4       3       4       4       4       3
+cow-her       2       2       -       3       3       3       3       2       1       3       3       3       2       4       4       3
+ dumper       0       0       1       -       1       4       4       2       4       2       4       3       3       3       4       3
+sheep-c       0       0       1       3       -       3       3       3       3       2       2       3       3       3       3       4
+reactiv       0       0       1       0       1       -       4       2       3       2       4       3       3       3       4       3
+reactiv       0       0       1       0       1       0       -       2       4       2       4       3       3       3       4       3
+melon-m       0       0       2       2       1       2       2       -       3       1       3       0       3       3       4       4
+no-anim       0       3       3       0       1       1       0       1       -       3       1       3       2       4       1       4
+labor-m       0       1       1       2       2       2       2       3       1       -       2       2       1       3       2       2
+default       0       0       1       0       2       0       0       1       3       2       -       4       3       2       4       3
+goose-l       2       1       1       1       1       1       1       4       1       2       0       -       2       2       2       4
+rx-goos       2       0       2       1       1       1       1       1       2       3       1       2       -       2       2       2
+cows-la       0       0       0       1       1       1       1       1       0       1       2       2       2       -       2       4
+hoarder       0       0       0       0       1       0       0       0       3       2       0       2       2       2       -       2
+staples       0       1       1       1       0       1       1       0       0       2       1       0       2       0       2       -
